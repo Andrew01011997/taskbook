@@ -1,4 +1,5 @@
 // Golden-master тест: поточна реалізація має поводитися так само, як оригінал 0.3.0.
+// Єдина ручна правка еталона: вивід --version (1.0.0 замість 0.3.0) після реінжинірингу.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
