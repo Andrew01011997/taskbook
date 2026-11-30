@@ -1687,11 +1687,11 @@
     "step": 20,
     "args": [
       "-p",
-      "@4",
+      "@5",
       "1"
     ],
     "status": 0,
-    "stdout": "\n ✔  Updated priority of task: 4 to normal\n",
+    "stdout": "\n ✔  Updated priority of task: 5 to normal\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -1747,8 +1747,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -1762,7 +1761,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -1861,8 +1860,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -1876,7 +1874,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -1975,8 +1973,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -1990,7 +1987,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2090,8 +2087,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2105,7 +2101,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2207,8 +2203,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2222,7 +2217,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2320,8 +2315,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2335,7 +2329,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2433,8 +2427,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2448,7 +2441,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2548,8 +2541,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2563,7 +2555,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2662,8 +2654,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2677,7 +2668,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2776,8 +2767,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2791,7 +2781,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -2892,8 +2882,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -2908,7 +2897,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3006,8 +2995,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3022,7 +3010,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3120,8 +3108,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3136,7 +3123,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3175,7 +3162,7 @@
     "step": 33,
     "args": [],
     "status": 0,
-    "stdout": "\n  @cooking [1/1]\n    1. ✔  Make some vanilla buttercream 3d \n\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    4. ●  Mergesort worse-case O(nlogn) 3d \n    5. ☐  Clean the kitchen (!!) 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 3d \n    6. ●  Remember milk 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  @cooking [1/1]\n    1. ✔  Make some vanilla buttercream 3d \n\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    4. ●  Mergesort worse-case O(nlogn) 3d \n    5. ☐  Clean the kitchen 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 3d \n    6. ●  Remember milk 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -3231,8 +3218,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3247,7 +3233,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3288,7 +3274,7 @@
       "--timeline"
     ],
     "status": 0,
-    "stdout": "\n  Thu Jan 15 2026 [2/4]\n    1. ✔  Make some vanilla buttercream @cooking \n    2. ✔  Improve documentation @coding ★\n    3. ☐  Review PR #42 (!!) @coding @reviews \n    4. ●  Mergesort worse-case O(nlogn) @coding \n    5. ☐  Clean the kitchen (!!) @coding \n    6. ●  Remember milk  \n\n  Sat Jan 17 2026 [0/1]\n    7. ☐  Write tests @coding \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  Thu Jan 15 2026 [2/4]\n    1. ✔  Make some vanilla buttercream @cooking \n    2. ✔  Improve documentation @coding ★\n    3. ☐  Review PR #42 (!!) @coding @reviews \n    4. ●  Mergesort worse-case O(nlogn) @coding \n    5. ☐  Clean the kitchen @coding \n    6. ●  Remember milk  \n\n  Sat Jan 17 2026 [0/1]\n    7. ☐  Write tests @coding \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -3344,8 +3330,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3360,7 +3345,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3401,7 +3386,7 @@
       "-i"
     ],
     "status": 0,
-    "stdout": "\n  Thu Jan 15 2026 [2/4]\n    1. ✔  Make some vanilla buttercream @cooking \n    2. ✔  Improve documentation @coding ★\n    3. ☐  Review PR #42 (!!) @coding @reviews \n    4. ●  Mergesort worse-case O(nlogn) @coding \n    5. ☐  Clean the kitchen (!!) @coding \n    6. ●  Remember milk  \n\n  Sat Jan 17 2026 [Today] [0/1]\n    7. ☐  Write tests @coding \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  Thu Jan 15 2026 [2/4]\n    1. ✔  Make some vanilla buttercream @cooking \n    2. ✔  Improve documentation @coding ★\n    3. ☐  Review PR #42 (!!) @coding @reviews \n    4. ●  Mergesort worse-case O(nlogn) @coding \n    5. ☐  Clean the kitchen @coding \n    6. ●  Remember milk  \n\n  Sat Jan 17 2026 [Today] [0/1]\n    7. ☐  Write tests @coding \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -3457,8 +3442,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3473,7 +3457,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3571,8 +3555,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3587,7 +3570,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3686,8 +3669,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3702,7 +3684,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3800,8 +3782,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3816,7 +3797,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -3858,7 +3839,7 @@
       "pending"
     ],
     "status": 0,
-    "stdout": "\n  @coding [0/3]\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen (!!) 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [0/3]\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -3914,8 +3895,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -3930,7 +3910,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4028,8 +4008,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4044,7 +4023,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4143,8 +4122,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4159,7 +4137,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4201,7 +4179,7 @@
       "coding"
     ],
     "status": 0,
-    "stdout": "\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    4. ●  Mergesort worse-case O(nlogn) 3d \n    5. ☐  Clean the kitchen (!!) 3d \n    7. ☐  Write tests 1d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    4. ●  Mergesort worse-case O(nlogn) 3d \n    5. ☐  Clean the kitchen 3d \n    7. ☐  Write tests 1d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -4257,8 +4235,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4273,7 +4250,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4372,8 +4349,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4388,7 +4364,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4486,8 +4462,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4502,7 +4477,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4600,8 +4575,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4616,7 +4590,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4659,7 +4633,7 @@
       "coding"
     ],
     "status": 0,
-    "stdout": "\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen (!!) 3d \n    7. ☐  Write tests 1d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [1/4]\n    2. ✔  Improve documentation 3d ★\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen 3d \n    7. ☐  Write tests 1d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -4715,8 +4689,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4731,7 +4704,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4774,7 +4747,7 @@
       "unknown-attr"
     ],
     "status": 0,
-    "stdout": "\n  @coding [0/3]\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen (!!) 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [0/3]\n    3. ☐  Review PR #42 (!!) 3d \n    5. ☐  Clean the kitchen 3d \n    7. ☐  Write tests 1d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 3d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 3d \n\n  40% of all tasks complete.\n  2 done · 0 in-progress · 3 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/storage/storage.json": {
@@ -4830,8 +4803,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "5": {
           "_id": 5,
@@ -4846,7 +4818,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -4901,8 +4873,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook/storage/storage.json": {
@@ -4962,7 +4933,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5019,8 +4990,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "2": {
           "_id": 2,
@@ -5094,7 +5064,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5134,8 +5104,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         },
         "2": {
           "_id": 2,
@@ -5209,7 +5178,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5313,7 +5282,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5335,8 +5304,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5429,7 +5397,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5451,8 +5419,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5544,7 +5511,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5566,8 +5533,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5659,7 +5625,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5681,8 +5647,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5774,7 +5739,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5796,8 +5761,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5889,7 +5853,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -5911,8 +5875,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -5926,7 +5889,7 @@
     "step": 57,
     "args": [],
     "status": 0,
-    "stdout": "\n  @coding [0/2]\n    3. ☐  Review PR #42 (!!) 4d \n    5. ☐  Clean the kitchen (!!) 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 4d \n    6. ●  Remember milk 4d \n\n  0% of all tasks complete.\n  0 done · 0 in-progress · 2 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [0/2]\n    3. ☐  Review PR #42 (!!) 4d \n    5. ☐  Clean the kitchen 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  @reviews [0/1]\n    3. ☐  Review PR #42 (!!) 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 4d \n    6. ●  Remember milk 4d \n\n  0% of all tasks complete.\n  0 done · 0 in-progress · 2 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -6002,7 +5965,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6024,8 +5987,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6118,7 +6080,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6140,8 +6102,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6155,7 +6116,7 @@
     "step": 60,
     "args": [],
     "status": 0,
-    "stdout": "\n  @coding [1/2]\n    5. ☐  Clean the kitchen (!!) 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 4d \n    6. ●  Remember milk 4d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [1/2]\n    5. ☐  Clean the kitchen 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 4d \n    6. ●  Remember milk 4d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -6231,7 +6192,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6253,8 +6214,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6270,7 +6230,7 @@
       "--timeline"
     ],
     "status": 0,
-    "stdout": "\n  Thu Jan 15 2026 [1/2]\n    5. ☐  Clean the kitchen (!!) @coding \n    6. ●  Remember milk  \n    7. ●  Mergesort worse-case O(nlogn) @coding \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
+    "stdout": "\n  Thu Jan 15 2026 [1/2]\n    5. ☐  Clean the kitchen @coding \n    6. ●  Remember milk  \n    7. ●  Mergesort worse-case O(nlogn) @coding \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -6346,7 +6306,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6368,8 +6328,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6383,7 +6342,7 @@
     "step": 63,
     "args": [],
     "status": 0,
-    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 4d \n    5. ☐  Clean the kitchen (!!) 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 4d \n    6. ●  Remember milk 4d \n",
+    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 4d \n    5. ☐  Clean the kitchen 4d \n    7. ●  Mergesort worse-case O(nlogn) 4d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 4d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 4d \n    6. ●  Remember milk 4d \n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -6459,7 +6418,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6481,8 +6440,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6574,7 +6532,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6596,8 +6554,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6690,7 +6647,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6712,8 +6669,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6807,7 +6763,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6829,8 +6785,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -6922,7 +6877,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -6944,8 +6899,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7037,7 +6991,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7059,8 +7013,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7152,7 +7105,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7174,8 +7127,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7191,7 +7143,7 @@
       "--unknown-flag"
     ],
     "status": 0,
-    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 5d \n    5. ☐  Clean the kitchen (!!) 5d \n    7. ●  Mergesort worse-case O(nlogn) 5d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 5d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 5d \n    6. ●  Remember milk 5d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 5d \n    5. ☐  Clean the kitchen 5d \n    7. ●  Mergesort worse-case O(nlogn) 5d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 5d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 5d \n    6. ●  Remember milk 5d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -7267,7 +7219,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7289,8 +7241,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7302,6 +7253,120 @@
   },
   {
     "step": 72,
+    "args": [
+      "--taskbook-dir"
+    ],
+    "status": 1,
+    "stdout": "\n  ✖  Please provide a value for --taskbook-dir or remove the flag.\n",
+    "stderr": "",
+    "files": {
+      ".taskbook/archive/archive.json": {
+        "2": {
+          "_id": 2,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Improve documentation",
+          "isStarred": true,
+          "boards": [
+            "@coding"
+          ],
+          "_isTask": true,
+          "isComplete": true,
+          "inProgress": false,
+          "priority": 1
+        },
+        "3": {
+          "_id": 3,
+          "_date": "Sat Jan 17 2026",
+          "_timestamp": 1768644000000,
+          "description": "Write tests",
+          "isStarred": false,
+          "boards": [
+            "@coding"
+          ],
+          "_isTask": true,
+          "isComplete": false,
+          "inProgress": false,
+          "priority": 1
+        },
+        "4": {
+          "_id": 4,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Make some vanilla buttercream",
+          "isStarred": false,
+          "boards": [
+            "@cooking"
+          ],
+          "_isTask": true,
+          "isComplete": true,
+          "inProgress": false,
+          "priority": 1
+        }
+      },
+      ".taskbook/storage/storage.json": {
+        "3": {
+          "_id": 3,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Review PR #42",
+          "isStarred": false,
+          "boards": [
+            "@coding",
+            "@reviews"
+          ],
+          "_isTask": true,
+          "isComplete": true,
+          "inProgress": false,
+          "priority": 3
+        },
+        "5": {
+          "_id": 5,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Clean the kitchen",
+          "isStarred": false,
+          "boards": [
+            "My Board",
+            "@coding"
+          ],
+          "_isTask": true,
+          "isComplete": false,
+          "inProgress": false,
+          "priority": 1
+        },
+        "6": {
+          "_id": 6,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Remember milk",
+          "isStarred": false,
+          "boards": [
+            "My Board"
+          ],
+          "_isTask": false
+        },
+        "7": {
+          "_id": 7,
+          "_date": "Thu Jan 15 2026",
+          "_timestamp": 1768471200000,
+          "description": "Mergesort worse-case O(nlogn)",
+          "isStarred": false,
+          "boards": [
+            "@coding"
+          ],
+          "_isTask": false
+        }
+      },
+      ".taskbook.json": {
+        "taskbookDirectory": "~",
+        "displayCompleteTasks": true,
+        "displayProgressOverview": true
+      }
+    }
+  },
+  {
+    "step": 73,
     "args": [
       "--taskbook-dir",
       "{HOME}/custom",
@@ -7385,7 +7450,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7407,8 +7472,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7419,7 +7483,7 @@
     }
   },
   {
-    "step": 74,
+    "step": 75,
     "args": [
       "--taskbook-dir",
       "{HOME}/custom",
@@ -7505,7 +7569,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7527,8 +7591,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7555,7 +7618,7 @@
     }
   },
   {
-    "step": 75,
+    "step": 76,
     "args": [
       "--taskbook-dir",
       "{HOME}/custom"
@@ -7637,7 +7700,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7659,8 +7722,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7687,7 +7749,7 @@
     }
   },
   {
-    "step": 76,
+    "step": 77,
     "args": [
       "--taskbook-dir",
       "{HOME}/custom/.taskbook",
@@ -7772,7 +7834,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7794,8 +7856,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7833,7 +7894,7 @@
     }
   },
   {
-    "step": 77,
+    "step": 78,
     "args": [],
     "status": 0,
     "stdout": "\n  My Board [0/1]\n    1. ☐  In custom dir\n    2. ●  Direct path\n\n  0% of all tasks complete.\n  0 done · 0 in-progress · 1 pending · 1 note \n\n",
@@ -7912,7 +7973,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -7934,8 +7995,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -7973,7 +8033,7 @@
     }
   },
   {
-    "step": 78,
+    "step": 79,
     "args": [],
     "status": 1,
     "stdout": "\n ✖  Custom app directory was not found on your system: <HOME>/missing\n",
@@ -8052,7 +8112,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -8074,8 +8134,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -8113,7 +8172,7 @@
     }
   },
   {
-    "step": 80,
+    "step": 81,
     "args": [
       "--task",
       "@cfg",
@@ -8197,7 +8256,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -8219,8 +8278,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -8272,10 +8330,10 @@
     }
   },
   {
-    "step": 82,
+    "step": 83,
     "args": [],
     "status": 0,
-    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 12d \n    5. ☐  Clean the kitchen (!!) 12d \n    7. ●  Mergesort worse-case O(nlogn) 12d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 12d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen (!!) 12d \n    6. ●  Remember milk 12d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
+    "stdout": "\n  @coding [1/2]\n    3. ✔  Review PR #42 12d \n    5. ☐  Clean the kitchen 12d \n    7. ●  Mergesort worse-case O(nlogn) 12d \n\n  @reviews [1/1]\n    3. ✔  Review PR #42 12d \n\n  My Board [0/1]\n    5. ☐  Clean the kitchen 12d \n    6. ●  Remember milk 12d \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -8351,7 +8409,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -8373,8 +8431,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
@@ -8426,12 +8483,12 @@
     }
   },
   {
-    "step": 83,
+    "step": 84,
     "args": [
       "--timeline"
     ],
     "status": 0,
-    "stdout": "\n  Thu Jan 15 2026 [1/2]\n    3. ✔  Review PR #42 @coding @reviews \n    5. ☐  Clean the kitchen (!!) @coding \n    6. ●  Remember milk  \n    7. ●  Mergesort worse-case O(nlogn) @coding \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
+    "stdout": "\n  Thu Jan 15 2026 [1/2]\n    3. ✔  Review PR #42 @coding @reviews \n    5. ☐  Clean the kitchen @coding \n    6. ●  Remember milk  \n    7. ●  Mergesort worse-case O(nlogn) @coding \n\n  50% of all tasks complete.\n  1 done · 0 in-progress · 1 pending · 2 notes \n\n",
     "stderr": "",
     "files": {
       ".taskbook/archive/archive.json": {
@@ -8507,7 +8564,7 @@
           "_isTask": true,
           "isComplete": false,
           "inProgress": false,
-          "priority": 3
+          "priority": 1
         },
         "6": {
           "_id": 6,
@@ -8529,8 +8586,7 @@
           "boards": [
             "@coding"
           ],
-          "_isTask": false,
-          "priority": 1
+          "_isTask": false
         }
       },
       ".taskbook.json": {
