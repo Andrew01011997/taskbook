@@ -1,7 +1,7 @@
 {
   "name": "taskbook",
   "productName": "Taskbook",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "description": "Tasks, boards & notes for the command-line habitat",
   "repository": "klaudiosinani/taskbook",
   "license": "MIT",
@@ -11,15 +11,13 @@
     "url": "https://klaudiosinani.com"
   },
   "bin": {
-    "tb": "cli.js"
+    "tb": "dist/cli.js"
   },
   "engines": {
-    "node": ">=6"
+    "node": ">=22.18"
   },
   "files": [
-    "src",
-    "cli.js",
-    "index.js"
+    "dist"
   ],
   "keywords": [
     "task",
@@ -33,15 +31,13 @@
     "cli",
     "app"
   ],
-  "configuration": {
-    "default": {
-      "taskbookDirectory": "~",
-      "displayCompleteTasks": true,
-      "displayProgressOverview": true
-    }
-  },
   "scripts": {
-    "test": "xo"
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"test/**/*.test.ts\"",
+    "test:unit": "node --test \"test/unit/**/*.test.ts\"",
+    "test:golden": "npm run build && node --test test/characterization/characterization.test.ts",
+    "coverage": "npm run build && node --test --experimental-test-coverage --test-coverage-include=\"src/**\" \"test/unit/**/*.test.ts\""
   },
   "dependencies": {
     "chalk": "^2.4.1",
@@ -51,9 +47,8 @@
     "update-notifier": "^2.5.0"
   },
   "devDependencies": {
-    "xo": "*"
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
   },
-  "xo": {
-    "space": 2
-  }
+  "type": "module"
 }

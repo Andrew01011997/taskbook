@@ -383,8 +383,17 @@ For more info on how to contribute to the project, please read the [contributing
 
 - Fork the repository and clone it to your machine
 - Navigate to your local fork: `cd taskbook`
-- Install the project dependencies: `npm install` or `yarn install`
-- Lint the code for errors: `npm test` or `yarn test`
+- Install the project dependencies: `npm install`
+- Type-check the sources: `npm run typecheck`
+- Build the CLI into `dist/`: `npm run build`
+- Run unit and golden master tests: `npm test`
+
+The sources are written in TypeScript (Node.js 22.18+) and organized in layers:
+
+- `src/domain` — items, task states, filters (specifications), grouping and the repository interface
+- `src/application` — one class per CLI action (commands), the command registry and the `Taskbook` facade
+- `src/infrastructure` — JSON file storage, configuration, console output and clipboard adapters
+- `src/cli` — argument parsing, generated help and the composition root
 
 ## Related
 

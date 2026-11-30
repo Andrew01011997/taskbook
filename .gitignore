@@ -21,3 +21,7 @@ parts
 stage
 snap
 *.snap
+
+# build
+dist
+coverage
