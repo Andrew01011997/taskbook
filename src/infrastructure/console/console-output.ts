@@ -38,6 +38,13 @@ const PRIORITY_LABELS: Readonly<Record<Priority, string>> = {
   3: red('high'),
 };
 
+function colorPercent(percent: number): string {
+  if (percent >= 75) {
+    return green(`${percent}%`);
+  }
+  return percent >= 50 ? yellow(`${percent}%`) : `${percent}%`;
+}
+
 export interface ConsoleOutputOptions {
   readonly clock: Clock;
   readonly displayCompleteTasks: boolean;
@@ -68,7 +75,6 @@ export class ConsoleOutput implements TaskbookOutput {
       return;
     }
 
-    const coloredPercent = percent >= 75 ? green(`${percent}%`) : percent >= 50 ? yellow(`${percent}%`) : `${percent}%`;
     const status = [
       `${green(String(complete))} ${grey('done')}`,
       `${blue(String(inProgress))} ${grey('in-progress')}`,
@@ -79,7 +85,7 @@ export class ConsoleOutput implements TaskbookOutput {
     if (complete + inProgress + pending + notes === 0) {
       signale.log({ prefix: '\n ', message: 'Type `tb --help` to get started' });
     }
-    signale.log({ prefix: '\n ', message: grey(`${coloredPercent} of all tasks complete.`) });
+    signale.log({ prefix: '\n ', message: grey(`${colorPercent(percent)} of all tasks complete.`) });
     signale.log({ prefix: ' ', message: status.join(grey(' · ')), suffix: '\n' });
   }
 

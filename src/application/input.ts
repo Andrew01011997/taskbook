@@ -12,22 +12,11 @@ export interface NewItemInput {
 
 // «@board» — дошка, «p:N» — пріоритет, решта — опис.
 export function parseNewItem(input: readonly string[]): NewItemInput {
-  const boards: string[] = [];
-  const words: string[] = [];
-  let priority: Priority | undefined;
+  const priorities = input.map(parsePriorityToken).filter((priority) => priority !== undefined);
+  const textTokens = input.filter((token) => parsePriorityToken(token) === undefined);
+  const boards = textTokens.filter(isBoardToken);
+  const description = textTokens.filter((token) => !isBoardToken(token)).join(' ');
 
-  for (const token of input) {
-    const tokenPriority = parsePriorityToken(token);
-    if (tokenPriority !== undefined) {
-      priority ??= tokenPriority;
-    } else if (token.startsWith('@') && token.length > 1) {
-      boards.push(token);
-    } else {
-      words.push(token);
-    }
-  }
-
-  const description = words.join(' ');
   // Виправлення Д1: оригінал створював задачу з порожнім описом.
   if (description.length === 0) {
     throw new TaskbookError('missing-description');
@@ -36,8 +25,13 @@ export function parseNewItem(input: readonly string[]): NewItemInput {
   return {
     boards: boards.length === 0 ? [MY_BOARD] : boards,
     description,
-    priority: priority ?? DEFAULT_PRIORITY,
+    priority: priorities[0] ?? DEFAULT_PRIORITY,
   };
+}
+
+// «@» без назви — частина опису, а не дошка.
+function isBoardToken(token: string): boolean {
+  return token.startsWith('@') && token.length > 1;
 }
 
 // Перевіряє список ідентифікаторів і повертає їх без повторів.

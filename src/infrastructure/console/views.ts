@@ -22,16 +22,20 @@ export abstract class GroupedItemsView {
 
   render(groups: ItemGroups): void {
     for (const [title, items] of groups) {
-      if (!this.displayCompleteTasks && isGroupComplete(items)) {
-        continue;
-      }
-      this.renderTitle(title, items);
-      for (const item of items) {
-        if (this.displayCompleteTasks || !isTask(item) || !item.isComplete) {
-          this.renderItem(item);
-        }
+      if (this.isVisibleGroup(items)) {
+        this.renderTitle(title, items);
+        items.filter((item) => this.isVisibleItem(item)).forEach((item) => this.renderItem(item));
       }
     }
+  }
+
+  // Налаштування displayCompleteTasks приховує виконані задачі та повністю виконані групи.
+  private isVisibleGroup(items: readonly Item[]): boolean {
+    return this.displayCompleteTasks || !isGroupComplete(items);
+  }
+
+  private isVisibleItem(item: Item): boolean {
+    return this.displayCompleteTasks || !isTask(item) || !item.isComplete;
   }
 
   protected abstract suffix(item: Item): string;
